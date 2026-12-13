@@ -1,0 +1,426 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background: radial-gradient(
+        circle at top right,
+        #252b36 0%,
+        #101820 45%,
+        #000000 100%
+    );
+
+    min-height: 100vh;
+    background-attachment: fixed;
+}
+
+
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    padding: 20px 30px;
+    margin: 20px;
+
+    background: rgba(20, 30, 40, 0.7);
+    border: 1px solid rgba(0, 255, 255, 0.5);
+    border-radius: 15px;
+}
+
+nav h2 {
+    color: white;
+    font-family: Orbitron, sans-serif;
+    font-size: 22px;
+}
+
+nav ul {
+    display: flex;
+    gap: 30px;
+    list-style: none;
+}
+
+nav ul li a {
+    color: #b5b5b5;
+    font-family: Orbitron, sans-serif;
+    font-size: 13px;
+    text-decoration: none;
+    transition: 0.3s ease;
+}
+
+nav ul li a:hover {
+    color: aqua;
+    text-shadow: 0 0 10px aqua;
+}
+
+
+.home {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 50px;
+
+    padding: 80px 100px;
+}
+
+.home-content {
+    flex: 1;
+}
+
+.home h1 {
+    color: aqua;
+    font-family: "Zen Dots", sans-serif;
+    font-size: 28px;
+    line-height: 1.6;
+}
+
+#summary {
+    color: #b5b5b5;
+    font-family: Rationale, sans-serif;
+    font-size: 21px;
+    line-height: 1.6;
+    padding-top: 25px;
+}
+
+
+
+
+.home-links {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+    margin-top: 25px;
+}
+
+.home-links a {
+    color: aqua;
+    font-family: Orbitron, sans-serif;
+    font-size: 12px;
+    text-decoration: none;
+
+    padding: 12px 18px;
+
+    border: 1px solid aqua;
+    border-radius: 8px;
+
+    transition: 0.3s ease;
+}
+
+.home-links a:hover {
+    background: aqua;
+    color: black;
+}
+
+
+.profile-image {
+    width: 260px;
+    height: 260px;
+    flex-shrink: 0;
+
+    border-radius: 50%;
+    overflow: hidden;
+
+    border: 2px solid aqua;
+
+    box-shadow: 0 0 20px rgba(0, 255, 255, 0.2);
+}
+
+.profile-image img {
+    width: 100%;
+    height: 100%;
+
+    object-fit: cover;
+    object-position: center 25%;
+
+    border-radius: 50%;
+    display: block;
+}
+
+
+.sec1 {
+    padding: 50px 100px;
+}
+
+#About {
+    color: aqua;
+    font-family: Orbitron, sans-serif;
+    font-size: 20px;
+}
+
+#career {
+    color: #b5b5b5;
+    font-family: Rationale, sans-serif;
+    font-size: 21px;
+    line-height: 1.7;
+
+    padding-top: 25px;
+    padding-bottom: 35px;
+
+    border-bottom: 1px solid rgba(0, 255, 255, 0.4);
+}
+
+
+
+.sec2 {
+    padding: 50px 100px;
+    position: relative;
+}
+
+
+
+
+.sec2::after {
+    content: "";
+
+    position: absolute;
+    bottom: 0;
+    left: 100px;
+    right: 100px;
+
+    height: 1px;
+    background: rgba(0, 255, 255, 0.4);
+}
+
+#Project {
+    color: aqua;
+    font-family: Orbitron, sans-serif;
+    font-size: 20px;
+
+    margin-bottom: 30px;
+}
+
+
+
+
+.project-card {
+    display: inline-block;
+    vertical-align: top;
+
+    width: calc(50% - 25px);
+    min-height: 230px;
+
+    padding: 30px;
+    margin: 10px;
+
+    background: rgba(20, 30, 40, 0.7);
+
+    border: 1px solid rgba(0, 255, 255, 0.4);
+    border-radius: 15px;
+
+    transition: 0.3s ease;
+}
+
+.project-card:hover {
+    transform: translateY(-7px);
+
+    border-color: aqua;
+
+    box-shadow: 0 0 15px rgba(0, 255, 255, 0.2);
+}
+
+.project-card h4 {
+    color: white;
+    font-family: Orbitron, sans-serif;
+    font-size: 17px;
+
+    margin-bottom: 18px;
+}
+
+.project-card p {
+    color: #b5b5b5;
+    font-family: Rationale, sans-serif;
+    font-size: 20px;
+    line-height: 1.6;
+}
+
+.project-card .project-tech {
+    color: aqua;
+    font-size: 17px;
+    margin-top: 20px;
+}
+
+
+
+.sec3 {
+    padding: 50px 100px;
+
+    position: relative;
+    border: none;
+}
+
+
+
+
+.sec3::before {
+    content: "";
+
+    position: absolute;
+    top: 0;
+    left: 100px;
+    right: 100px;
+
+    height: 1px;
+    background: rgba(0, 255, 255, 0.4);
+}
+
+
+
+
+.sec3::after {
+    content: "";
+
+    position: absolute;
+    bottom: 0;
+    left: 100px;
+    right: 100px;
+
+    height: 1px;
+    background: rgba(0, 255, 255, 0.4);
+}
+
+#Skills {
+    color: aqua;
+    font-family: Orbitron, sans-serif;
+    font-size: 20px;
+
+    margin-bottom: 25px;
+}
+
+
+
+
+.skills-container {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+.skills-container span {
+    color: white;
+    font-family: Rationale, sans-serif;
+    font-size: 18px;
+
+    padding: 11px 22px;
+
+    background: rgba(40, 50, 60, 0.7);
+
+    border: 1px solid #444;
+    border-radius: 30px;
+
+    transition: 0.3s ease;
+}
+
+.skills-container span:hover {
+    color: aqua;
+    border-color: aqua;
+
+    box-shadow: 0 0 10px rgba(0, 255, 255, 0.3);
+
+    transform: translateY(-3px);
+}
+
+
+
+.sec4 {
+    padding: 60px 100px 30px;
+}
+
+#Contact h3 {
+    color: aqua;
+    font-family: Orbitron, sans-serif;
+    font-size: 22px;
+
+    margin-bottom: 12px;
+}
+
+#Contact p {
+    color: #b5b5b5;
+    font-family: Rationale, sans-serif;
+    font-size: 20px;
+
+    margin-bottom: 30px;
+}
+
+
+
+
+.contact-container {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+
+
+
+.contact-card {
+    display: flex;
+    align-items: center;
+    gap: 18px;
+
+    width: 320px;
+    padding: 22px;
+
+    background: rgba(20, 30, 40, 0.7);
+
+    border: 1px solid #444;
+    border-radius: 12px;
+
+    transition: 0.3s ease;
+}
+
+.contact-card i {
+    color: aqua;
+    font-size: 26px;
+}
+
+.contact-card h4 {
+    color: white;
+    font-family: Orbitron, sans-serif;
+    font-size: 14px;
+
+    margin-bottom: 10px;
+}
+
+.contact-card a {
+    color: aqua;
+    font-family: Rationale, sans-serif;
+    font-size: 17px;
+
+    text-decoration: none;
+    overflow-wrap: anywhere;
+}
+
+.contact-card a:hover {
+    text-decoration: underline;
+}
+
+.contact-card:hover {
+    border-color: aqua;
+
+    transform: translateY(-5px);
+
+    box-shadow: 0 0 15px rgba(0, 255, 255, 0.2);
+}
+
+
+
+.copyright {
+    text-align: center;
+    color: #777;
+
+    font-family: Rationale, sans-serif;
+    font-size: 16px;
+
+    margin-top: 50px;
+    padding-top: 20px;
+
+    border-top: 1px solid rgba(0, 255, 255, 0.4);
+}
